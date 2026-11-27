@@ -329,5 +329,17 @@ class DocsTests(unittest.TestCase):
                 self.assertNotIn('\u2014', f.read_text(encoding='utf-8'), f)
 
 
+class SendCardsParityTests(unittest.TestCase):
+    """Completed pills use the same geometry and hover rules as Send Cards."""
+    def test_pill_matches_send_cards(self):
+        css = ic.CSS
+        for rule in ('gap:10px;padding:16px 20px', '.mn{font-weight:600;font-size:16px', '.body{padding:4px 22px 20px}',
+                     '.ic-oi{width:28px;height:28px;border-radius:8px', '>summary .tg:hover{background:',
+                     '@media(hover:hover) and (pointer:fine){.tg{opacity:0}'):
+            self.assertIn(rule, css)
+        # Card hover reveals the bare toggle; only the toggle itself gets the circle.
+        self.assertNotIn('summary:hover .tg', css)
+
+
 if __name__ == '__main__':
     unittest.main()

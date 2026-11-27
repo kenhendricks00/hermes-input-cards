@@ -177,7 +177,7 @@ CSS = """
  border:1px solid color-mix(in srgb,var(--fg) 9%,transparent);font-size:14.5px;line-height:1.45;overflow:hidden}
 .ic-card *{box-sizing:border-box}
 .ic-hd{display:flex;align-items:center;gap:9px;font-weight:600;font-size:14.5px}
-.ic-oi{width:24px;height:24px;border-radius:7px;display:grid;place-items:center;flex:none;color:var(--mfg);
+.ic-oi{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;flex:none;color:var(--mfg);
  background:color-mix(in srgb,var(--fg) 7%,transparent);box-shadow:0 0 0 1px color-mix(in srgb,var(--fg) 12%,transparent)}
 .ic-pad{padding:16px 18px 14px}
 .ic-t{font-weight:600;font-size:15.5px;margin:16px 0 2px}
@@ -194,11 +194,11 @@ CSS = """
 .ic-st{flex:none;padding:8px 18px;border-radius:999px;font-size:14px;color:var(--mfg);
  background:color-mix(in srgb,var(--fg) 8%,transparent)}
 .ic-help{color:inherit;text-decoration:underline;text-underline-offset:2px}
-details.ic-card>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:9px;padding:13px 16px;min-width:0}
+details.ic-card>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:16px 20px;min-width:0}
 details.ic-card>summary::-webkit-details-marker{display:none}
-details.ic-card>summary .mn{font-weight:600;flex:none}
+details.ic-card>summary .mn{font-weight:600;font-size:16px;flex:none}
 details.ic-card>summary .st{color:var(--mfg);flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-details.ic-card .body{padding:0 18px 16px}
+details.ic-card .body{padding:4px 22px 20px}
 details.ic-card .body .ic-t{margin-top:4px}
 .tg{width:28px;height:28px;border-radius:999px;display:grid;place-items:center;flex:none;margin:-4px -6px -4px 0;
  color:var(--mfg);transition:opacity .15s ease,background-color .15s ease,color .15s ease}
