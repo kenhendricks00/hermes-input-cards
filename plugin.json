@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "input-cards",
+  "version": "1.0.0",
+  "description": "Secret request cards for API keys and tokens: your Hermes agent asks through Hermes's native masked prompt, the value is saved to the profile .env without reaching the model, and inline Grok-style cards show Waiting, then a collapsed 'Saved' or 'Skipped' pill.",
+  "author": {
+    "name": "Kenneth Hendricks",
+    "url": "https://github.com/kenhendricks00"
+  },
+  "homepage": "https://github.com/kenhendricks00/hermes-input-cards",
+  "repository": "https://github.com/kenhendricks00/hermes-input-cards",
+  "license": "MIT",
+  "keywords": [
+    "secrets",
+    "api-keys",
+    "tokens",
+    "env",
+    "credentials",
+    "widget",
+    "preview"
+  ]
+}

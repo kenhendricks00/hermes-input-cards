@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Input Cards</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e2129"/>
+      <stop offset="1" stop-color="#121419"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- key -->
+  <circle cx="168" cy="228" r="74" fill="none" stroke="#e8eaef" stroke-width="34"/>
+  <circle cx="168" cy="228" r="18" fill="#e8eaef"/>
+  <path d="M240 228 h170 M352 228 v52 M404 228 v38" fill="none" stroke="#e8eaef" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- shield -->
+  <path d="M314 290 l70 -26 l70 26 v52 c0 46 -30 80 -70 96 c-40 -16 -70 -50 -70 -96 z" fill="#34d399" stroke="#121419" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M352 348 l22 22 l40 -42" fill="none" stroke="#06281c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
